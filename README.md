@@ -59,34 +59,23 @@ Right now I'm:
 
 ## Featured Project
 
-### 🚌 RuTampico
-
-A web and mobile platform designed to improve the way people understand and use **public transportation in Tampico, Tamaulipas**.
-
-RuTampico focuses on making local transportation information easier to access by allowing users to explore routes, visualize them on a map and plan their trips.
-
+### RuTAMPICO
+ 
+A public transportation platform designed to simplify urban mobility across **Tampico, Ciudad Madero, and Altamira, Tamaulipas**.
+ 
+Discover public transportation routes, plan your trips, and find out where to board, transfer, and get off to reach your destination.
+ 
 <p align="center">
-
 <a href="https://rutampico.com">
-<img src="https://img.shields.io/badge/Explore-RuTampico-blue?style=for-the-badge&logo=googlemaps"/>
+<img width="500" height="auto" alt="RuTAMPICO web app" src="https://github.com/user-attachments/assets/8a357643-93ad-4ccd-83af-1c4c40b3051f" />
 </a>
-
 </p>
-
-### Tech behind RuTampico
-
-* ⚛️ React Native
-* 📱 Expo
-* 🟦 TypeScript
-* 🟢 Node.js
-* ⚡ Fastify
-* 🗄️ MySQL
-* 🐳 Docker
-* 🌎 GeoJSON
-* 🗺️ Google Maps
-* 📍 Google Places API
-* 🗺️ OpenStreetMap
-* ☁️ Cloud infrastructure
+ 
+<p align="center">
+<a href="https://rutampico.com">
+<img src="https://img.shields.io/badge/Explore-RuTAMPICO-F5B700?style=for-the-badge&logo=googlemaps&logoColor=white%22"/>
+</a>
+</p>
 
 ---
 
